@@ -1,0 +1,193 @@
+[
+  {
+    "title": "How to recognise Subjects in English",
+    "authors": [
+      "Arto Anttila"
+    ],
+    "year": "1995",
+    "doi": "10.1515/9783110882629.315",
+    "journal": "Constraint Grammar",
+    "publisher": "DE GRUYTER MOUTON",
+    "type": ""
+  },
+  {
+    "title": "Using PRINCIPAR to Analyse a Software Manual Corpus",
+    "authors": [
+      "Dekang Lin"
+    ],
+    "year": "1996-01-01",
+    "doi": "10.1163/9789004653610_008",
+    "journal": "Industrial Parsing of Software Manuals",
+    "publisher": "BRILL",
+    "type": ""
+  },
+  {
+    "title": "Three new probabilistic models for dependency parsing",
+    "authors": [
+      "Jason Eisner"
+    ],
+    "year": "1996",
+    "doi": "10.3115/992628.992688",
+    "journal": "Proceedings of the 16th conference on Computational linguistics -",
+    "publisher": "Association for Computational Linguistics",
+    "type": ""
+  },
+  {
+    "title": "Dependency theory: A formalism and some observations",
+    "authors": [
+      "G David",
+      "Hays"
+    ],
+    "year": "1964",
+    "doi": "",
+    "journal": "Language",
+    "publisher": "",
+    "type": ""
+  },
+  {
+    "title": "Syntax -An International Handbook of Contemporary Research",
+    "authors": [],
+    "year": "1993",
+    "doi": "",
+    "journal": "Syntax -An International Handbook of Contemporary Research",
+    "publisher": "Walter de Gruyter",
+    "type": ""
+  },
+  {
+    "title": "English Word Grammar",
+    "authors": [
+      "Richard Hudson"
+    ],
+    "year": "1991",
+    "doi": "",
+    "journal": "Basil Blackwell",
+    "publisher": "",
+    "type": ""
+  },
+  {
+    "title": "Disambiguation of morphological analysis in Bantu languages",
+    "authors": [
+      "Arvi Hurskainen"
+    ],
+    "year": "1996",
+    "doi": "10.3115/992628.992726",
+    "journal": "Proceedings of the 16th conference on Computational linguistics -",
+    "publisher": "Association for Computational Linguistics",
+    "type": ""
+  },
+  {
+    "title": "Annotating 200 million words",
+    "authors": [
+      "Time J~rvinen"
+    ],
+    "year": "1994",
+    "doi": "10.3115/991886.991985",
+    "journal": "Proceedings of the 15th conference on Computational linguistics -",
+    "publisher": "Association for Computational Linguistics",
+    "type": ""
+  },
+  {
+    "title": "Constraint Grammar",
+    "authors": [
+      "Fred Karlsson",
+      "Atro Voutilainen"
+    ],
+    "year": "1995-12-31",
+    "doi": "10.1515/9783110882629",
+    "journal": "Natural Language Processing",
+    "publisher": "DE GRUYTER MOUTON",
+    "type": ""
+  },
+  {
+    "title": "Constraint grammar as a framework for parsing running text",
+    "authors": [
+      "Fred Karlsson"
+    ],
+    "year": "1990",
+    "doi": "10.3115/991146.991176",
+    "journal": "Proceedings of the 13th conference on Computational linguistics -",
+    "publisher": "Association for Computational Linguistics",
+    "type": ""
+  },
+  {
+    "title": "Slot Grammar",
+    "authors": [
+      "Michael Mccord"
+    ],
+    "year": "1990",
+    "doi": "10.1007/3-540-53082-7_20",
+    "journal": "Lecture Notes in Computer Science",
+    "publisher": "Springer Berlin Heidelberg",
+    "type": ""
+  },
+  {
+    "title": "Dependency Syntax: Theory and Practice",
+    "authors": [],
+    "year": "1987",
+    "doi": "",
+    "journal": "Dependency Syntax: Theory and Practice",
+    "publisher": "State University of New York Press",
+    "type": ""
+  },
+  {
+    "title": "Inducing constraint grammars",
+    "authors": [
+      "Christer Samuelsson",
+      "Pasi Tapanainen",
+      "Atro Voutilainen"
+    ],
+    "year": "1996",
+    "doi": "10.1007/bfb0033350",
+    "journal": "Lecture Notes in Computer Science",
+    "publisher": "Springer Berlin Heidelberg",
+    "type": ""
+  },
+  {
+    "title": "Parsing English with a link grammar",
+    "authors": [],
+    "year": "1991",
+    "doi": "",
+    "journal": "Parsing English with a link grammar",
+    "publisher": "",
+    "type": ""
+  },
+  {
+    "title": "Syntactic analysis of natural language using linguistic rules and corpus-based patterns",
+    "authors": [
+      "Pasi Tapanainen",
+      "Timo Järvinen"
+    ],
+    "year": "1994",
+    "doi": "10.3115/991886.991997",
+    "journal": "Proceedings of the 15th conference on Computational linguistics -",
+    "publisher": "Association for Computational Linguistics",
+    "type": ""
+  },
+  {
+    "title": "The Constraint Grammar Parser CG-2. Number 27 in Publications of the Department of General Linguistics",
+    "authors": [],
+    "year": "1996",
+    "doi": "",
+    "journal": "The Constraint Grammar Parser CG-2. Number 27 in Publications of the Department of General Linguistics",
+    "publisher": "",
+    "type": ""
+  },
+  {
+    "title": "l~ldments de syntaxe stvucturale",
+    "authors": [],
+    "year": "1959",
+    "doi": "",
+    "journal": "l~ldments de syntaxe stvucturale",
+    "publisher": "l~ditions Klincksieck",
+    "type": ""
+  },
+  {
+    "title": "Constraint Grammar",
+    "authors": [],
+    "year": "1995-12-31",
+    "doi": "10.1515/9783110882629",
+    "journal": "Constraint Grammar",
+    "publisher": "DE GRUYTER MOUTON",
+    "type": ""
+  }
+]

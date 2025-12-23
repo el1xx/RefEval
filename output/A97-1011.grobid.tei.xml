@@ -1,0 +1,391 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xlink="http://www.w3.org/1999/xlink" 
+ xmlns:mml="http://www.w3.org/1998/Math/MathML">
+	<teiHeader/>
+	<text>
+		<front/>
+		<body/>
+		<back>
+			<div>
+				<listBibl>
+<biblStruct xml:id="b0">
+	<analytic>
+		<title level="a" type="main">How to recognise Subjects in English</title>
+		<author>
+			<persName><forename type="first">Arto</forename><surname>Anttila</surname></persName>
+		</author>
+		<idno type="DOI">10.1515/9783110882629.315</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Constraint Grammar</title>
+		<imprint>
+			<publisher>DE GRUYTER MOUTON</publisher>
+			<date type="published" when="1995">1995</date>
+			<biblScope unit="page" from="315" to="358" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b1">
+	<analytic>
+		<title level="a" type="main">Using PRINCIPAR to Analyse a Software Manual Corpus</title>
+		<author>
+			<persName><forename type="first">Dekang</forename><surname>Lin</surname></persName>
+		</author>
+		<idno type="DOI">10.1163/9789004653610_008</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Industrial Parsing of Software Manuals</title>
+		<editor>
+			<persName><forename type="first">John</forename><surname>Carroll</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Prague</addrLine></address></meeting>
+		<imprint>
+			<publisher>BRILL</publisher>
+			<date type="published" when="1996-01-01">1996</date>
+			<biblScope unit="page" from="103" to="118" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b2">
+	<analytic>
+		<title level="a" type="main">Three new probabilistic models for dependency parsing</title>
+		<author>
+			<persName><forename type="first">Jason</forename><forename type="middle">M</forename><surname>Eisner</surname></persName>
+		</author>
+		<idno type="DOI">10.3115/992628.992688</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 16th conference on Computational linguistics -</title>
+		<meeting>the 16th conference on Computational linguistics<address><addrLine>Copenhagen</addrLine></address></meeting>
+		<imprint>
+			<publisher>Association for Computational Linguistics</publisher>
+			<date type="published" when="1996">1996</date>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page">340</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b3">
+	<analytic>
+		<title level="a" type="main">Dependency theory: A formalism and some observations</title>
+		<author>
+			<persName><forename type="first">G</forename><surname>David</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Hays</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Language</title>
+		<imprint>
+			<biblScope unit="volume">40</biblScope>
+			<biblScope unit="issue">4</biblScope>
+			<biblScope unit="page" from="511" to="525" />
+			<date type="published" when="1964">1964</date>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b4">
+	<!-- <analytic>
+		<title level="a" type="main">Dependency syntaxbasic ideas and the classical model</title>
+		<author>
+			<persName><forename type="first">Jiirgen</forename><surname>Hans</surname></persName>
+		</author>
+		<author>
+			<persName><surname>Heringer</surname></persName>
+		</author>
+	</analytic> -->
+	<monogr>
+		<title level="m">Syntax -An International Handbook of Contemporary Research</title>
+		<editor>
+			<persName><forename type="first">Joachim</forename><surname>Jacobs</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">Wolfgang</forename><surname>Arnim Von Stechow</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">Thee</forename><surname>Sternefeld</surname></persName>
+		</editor>
+		<editor>
+			<persName><surname>Venneman</surname></persName>
+		</editor>
+		<meeting><address><addrLine>Berlin -New York</addrLine></address></meeting>
+		<imprint>
+			<publisher>Walter de Gruyter</publisher>
+			<date type="published" when="1993">1993</date>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page" from="298" to="316" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b5">
+	<analytic>
+		<title level="a" type="main">English Word Grammar</title>
+		<author>
+			<persName><forename type="first">Richard</forename><surname>Hudson</surname></persName>
+		</author>
+	</analytic>
+	<monogr>
+		<title level="j">Basil Blackwell</title>
+		<imprint>
+			<date type="published" when="1991">1991</date>
+			<pubPlace>Cambridge, MA</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b6">
+	<analytic>
+		<title level="a" type="main">Disambiguation of morphological analysis in Bantu languages</title>
+		<author>
+			<persName><forename type="first">Arvi</forename><surname>Hurskainen</surname></persName>
+		</author>
+		<idno type="DOI">10.3115/992628.992726</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 16th conference on Computational linguistics -</title>
+		<meeting>the 16th conference on Computational linguistics<address><addrLine>Copenhagen</addrLine></address></meeting>
+		<imprint>
+			<publisher>Association for Computational Linguistics</publisher>
+			<date type="published" when="1996">1996</date>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page">568</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b7">
+	<analytic>
+		<title level="a" type="main">Annotating 200 million words</title>
+		<author>
+			<persName><forename type="first">Time</forename><surname>J~rvinen</surname></persName>
+		</author>
+		<idno type="DOI">10.3115/991886.991985</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 15th conference on Computational linguistics -</title>
+		<meeting>the 15th conference on Computational linguistics<address><addrLine>Kyoto</addrLine></address></meeting>
+		<imprint>
+			<publisher>Association for Computational Linguistics</publisher>
+			<date type="published" when="1994">1994</date>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page">565</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b8">
+	<analytic>
+		<title level="a" type="main">Constraint Grammar</title>
+		<author>
+			<persName><forename type="first">Fred</forename><surname>Karlsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Atro</forename><surname>Voutilainen</surname></persName>
+		</author>
+		<idno type="DOI">10.1515/9783110882629</idno>
+	</analytic>
+	<monogr>
+		<title level="j">Natural Language Processing</title>
+		<imprint>
+			<biblScope unit="volume">4</biblScope>
+			<date type="published" when="1995-12-31">1995</date>
+			<publisher>DE GRUYTER MOUTON</publisher>
+			<pubPlace>Berlin and N.Y.</pubPlace>
+		</imprint>
+	</monogr>
+	<note>Juha Heikkil~, and Arto Anttila</note>
+</biblStruct>
+
+<biblStruct xml:id="b9">
+	<analytic>
+		<title level="a" type="main">Constraint grammar as a framework for parsing running text</title>
+		<author>
+			<persName><forename type="first">Fred</forename><surname>Karlsson</surname></persName>
+		</author>
+		<idno type="DOI">10.3115/991146.991176</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 13th conference on Computational linguistics -</title>
+		<editor>
+			<persName><forename type="first">Hans</forename><surname>Karlgren</surname></persName>
+		</editor>
+		<meeting>the 13th conference on Computational linguistics<address><addrLine>Helsinki, Finland</addrLine></address></meeting>
+		<imprint>
+			<publisher>Association for Computational Linguistics</publisher>
+			<date type="published" when="1990">1990</date>
+			<biblScope unit="volume">3</biblScope>
+			<biblScope unit="page" from="168" to="173" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b10">
+	<analytic>
+		<title level="a" type="main">Slot Grammar</title>
+		<author>
+			<persName><forename type="first">Michael</forename><forename type="middle">C</forename><surname>Mccord</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/3-540-53082-7_20</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Lecture Notes in Computer Science</title>
+		<title level="s">Lecture Notes in Computer Science</title>
+		<editor>
+			<persName><forename type="first">Studer</forename></persName>
+		</editor>
+		<meeting><address><addrLine>Berlin</addrLine></address></meeting>
+		<imprint>
+			<publisher>Springer Berlin Heidelberg</publisher>
+			<date type="published" when="1990">1990</date>
+			<biblScope unit="page" from="118" to="145" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b11">
+	<monogr>
+		<title level="m" type="main">Dependency Syntax: Theory and Practice</title>
+		<author>
+			<persName><forename type="first">Igor</forename><forename type="middle">A</forename><surname>Mel'~uk</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1987">1987</date>
+			<publisher>State University of New York Press</publisher>
+			<pubPlace>Albany</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b12">
+	<analytic>
+		<title level="a" type="main">Inducing constraint grammars</title>
+		<author>
+			<persName><forename type="first">Christer</forename><surname>Samuelsson</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Pasi</forename><surname>Tapanainen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Atro</forename><surname>Voutilainen</surname></persName>
+		</author>
+		<idno type="DOI">10.1007/bfb0033350</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Lecture Notes in Computer Science</title>
+		<title level="s">Lecture Notes in Artificial Intelligence</title>
+		<editor>
+			<persName><forename type="first">Laurent</forename><surname>Miclet</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">Colin</forename><surname>De</surname></persName>
+		</editor>
+		<editor>
+			<persName><forename type="first">La</forename><surname>Higuera</surname></persName>
+		</editor>
+		<imprint>
+			<publisher>Springer Berlin Heidelberg</publisher>
+			<date type="published" when="1996">1996</date>
+			<biblScope unit="volume">1147</biblScope>
+			<biblScope unit="page" from="146" to="155" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b13">
+	<monogr>
+		<title level="m" type="main">Parsing English with a link grammar</title>
+		<author>
+			<persName><forename type="first">Daniel</forename><surname>Sleator</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Davy</forename><surname>Temperley</surname></persName>
+		</author>
+		<idno>CMU-CS-91-196</idno>
+		<imprint>
+			<date type="published" when="1991">1991</date>
+		</imprint>
+		<respStmt>
+			<orgName>Carnegie Mellon University</orgName>
+		</respStmt>
+	</monogr>
+	<note type="report_type">Technical Report</note>
+</biblStruct>
+
+<biblStruct xml:id="b14">
+	<analytic>
+		<title level="a" type="main">Syntactic analysis of natural language using linguistic rules and corpus-based patterns</title>
+		<author>
+			<persName><forename type="first">Pasi</forename><surname>Tapanainen</surname></persName>
+		</author>
+		<author>
+			<persName><forename type="first">Timo</forename><surname>Järvinen</surname></persName>
+		</author>
+		<idno type="DOI">10.3115/991886.991997</idno>
+	</analytic>
+	<monogr>
+		<title level="m">Proceedings of the 15th conference on Computational linguistics -</title>
+		<meeting>the 15th conference on Computational linguistics<address><addrLine>Kyoto</addrLine></address></meeting>
+		<imprint>
+			<publisher>Association for Computational Linguistics</publisher>
+			<date type="published" when="1994">1994</date>
+			<biblScope unit="volume">1</biblScope>
+			<biblScope unit="page">629</biblScope>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b15">
+	<monogr>
+		<title level="m" type="main">The Constraint Grammar Parser CG-2. Number 27 in Publications of the Department of General Linguistics</title>
+		<author>
+			<persName><forename type="first">Pasi</forename><surname>Tapanainen</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1996">1996</date>
+		</imprint>
+		<respStmt>
+			<orgName>University of Helsinki</orgName>
+		</respStmt>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b16">
+	<monogr>
+		<title level="m" type="main">l~ldments de syntaxe stvucturale</title>
+		<author>
+			<persName><forename type="first">Lucien</forename><surname>Tesnisre</surname></persName>
+		</author>
+		<imprint>
+			<date type="published" when="1959">1959</date>
+			<publisher>l~ditions Klincksieck</publisher>
+			<pubPlace>Paris</pubPlace>
+		</imprint>
+	</monogr>
+</biblStruct>
+
+<biblStruct xml:id="b17">
+	<monogr>
+		<title level="m" type="main">Constraint Grammar</title>
+		<author>
+			<persName><forename type="first">Atro</forename><surname>Voutilainen</surname></persName>
+		</author>
+		<idno type="DOI">10.1515/9783110882629</idno>
+		<editor>Karlsson et al.</editor>
+		<imprint>
+			<date type="published" when="1995-12-31">1995</date>
+			<publisher>DE GRUYTER MOUTON</publisher>
+			<biblScope unit="page" from="165" to="284" />
+		</imprint>
+	</monogr>
+</biblStruct>
+
+				</listBibl>
+			</div>
+		</back>
+	</text>
+</TEI>
