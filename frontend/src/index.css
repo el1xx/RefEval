@@ -1,0 +1,119 @@
+:root {
+  --font-family-space-grotesk: 'Space Grotesk', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --color-primary: #5F5980;
+  --color-secondary: #343434;
+  --color-background: #DFDFDF;
+  --color-dark-blue: #2F3061;
+  --color-blue: #0E34A0;
+  --color-red: #A00E0E;
+  --color-yellow: #A0830E;
+  --color-green: #1D7320;
+
+  --color-text-primary: #000000;
+  --color-text-secondary: var(--color-secondary);
+  --color-text-light: #DFDFDF;
+
+  --bg-primary: #DFDFDF;
+  --bg-secondary: #f5f5f5;
+
+  --text-h1: 2.5rem;
+  --text-h2: 2rem;
+  --text-h3: 1.75rem;
+  --text-h4: 1.5rem;
+  --text-h5: 1.25rem;
+  --text-h6: 1rem;
+  --text-body: 1rem;
+
+  /* spacing — were undefined before, causing all spacing to collapse to 0 */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 40px;
+
+  /* border radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  font-weight: 500;
+  color: var(--color-secondary);
+  text-decoration: inherit;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  text-align: center;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg-primary);
+  font-family: var(--font-family-space-grotesk);
+  color: var(--color-text-primary);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-space-grotesk);
+  font-weight: 500;
+}
+
+h1 { font-size: var(--text-h1); line-height: 100%; margin-bottom: var(--spacing-lg); }
+h2 { font-size: var(--text-h2); margin-bottom: var(--spacing-md); }
+h3 { font-size: var(--text-h3); margin-bottom: var(--spacing-md); }
+h4 { font-size: var(--text-h4); margin-bottom: var(--spacing-sm); }
+h5 { font-size: var(--text-h5); margin-bottom: var(--spacing-sm); }
+h6 { font-size: var(--text-h6); margin-bottom: var(--spacing-sm); }
+
+p {
+  font-size: var(--text-body);
+  line-height: 1.6;
+  margin-bottom: var(--spacing-md);
+}
+
+button, .btn {
+  font-family: inherit;
+  font-size: var(--text-body);
+  font-weight: 500;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+.error-message {
+  color: var(--color-red);
+  font-size: var(--text-body);
+  margin: 8px 0;
+}

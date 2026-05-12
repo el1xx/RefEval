@@ -1,0 +1,190 @@
+.uploader-box-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.upload-box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.drop-zone {
+    width: 100%;
+    max-width: 900px;
+    height: 80vh;
+    max-height: 500px;
+    border: 2px dashed var(--color-secondary);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.select-files-btn {
+    background-color: var(--color-secondary);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: var(--text-h5);
+    cursor: pointer;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    font-family: inherit;
+}
+
+.select-files-btn:hover {
+    opacity: 0.85;
+}
+
+.drop-text {
+    color: var(--color-secondary);
+    font-size: var(--text-body);
+    margin: 5px 0;
+}
+
+.supported-format {
+    color: var(--color-secondary);
+    font-size: var(--text-body);
+}
+
+.file-list {
+    width: 100%;
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.file-item {
+    padding: 8px 5px;
+    font-size: var(--text-body);
+    color: var(--color-secondary);
+    text-align: center;
+}
+
+.file-name {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.validation-options {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 60%;
+}
+
+.validate-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: var(--text-body);
+    color: var(--color-secondary);
+    cursor: pointer;
+}
+
+.validate-label input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: var(--color-secondary);
+}
+
+.email-input {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: var(--text-body);
+    font-family: inherit;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-sizing: border-box;
+}
+
+.email-input:focus {
+    outline: none;
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 0 1px var(--color-secondary);
+}
+
+.progress-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 80%;
+}
+
+.progress-message {
+    font-size: var(--text-body);
+    color: var(--color-secondary);
+    margin: 0;
+}
+
+.progress-bar-track {
+    width: 100%;
+    height: 10px;
+    background-color: #ccc;
+    border-radius: 99px;
+    overflow: hidden;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background-color: var(--color-secondary);
+    border-radius: 99px;
+    transition: width 0.4s ease;
+}
+
+.progress-percent {
+    font-size: var(--text-body);
+    color: var(--color-secondary);
+    margin: 0;
+}
+
+.submit-btn {
+    background-color: var(--color-secondary);
+    color: white;
+    border: none;
+    padding: 15px 60px;
+    font-size: var(--text-h5);
+    cursor: pointer;
+    border-radius: 12px;
+    font-family: inherit;
+    transition: opacity 0.2s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+    opacity: 0.85;
+}
+
+.submit-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.upload-error {
+    color: var(--color-red);
+    font-size: var(--text-body);
+    margin: 8px 0;
+}
+
+@media (max-width: 600px) {
+    .drop-zone { min-height: 250px; }
+    .select-files-btn { padding: 12px 30px; font-size: var(--text-h6); }
+    .drop-text, .supported-format { font-size: 1rem; }
+    .submit-btn { padding: 12px 40px; font-size: var(--text-h6); }
+    .validation-options { width: 90%; }
+}

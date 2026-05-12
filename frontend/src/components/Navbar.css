@@ -1,0 +1,142 @@
+.navbar {
+  	width: 100%;
+  	height: 85px;
+  	position: relative;
+  	display: flex;
+  	align-items: center;
+  	justify-content: space-between;
+  	padding: 10px 40px;
+  	box-sizing: border-box;
+  	gap: 20px;
+  	text-align: left;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 24px;
+    align-items: left;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em var(--color-primary));
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--color-secondary);
+    margin-left: 20px;
+    padding: 12px 5px;
+    font-size: var(--text-h6);
+    border-radius: 4px;
+    transition: background-color 0.1s;
+}
+
+.auth-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth-buttons .btn {
+  padding: 8px 15px;
+  border: 1px solid var(--color-secondary);
+  cursor: pointer;
+  font-size: var(--text-body);
+  border-radius: 12px;
+  width: auto;
+  min-width: fit-content;
+  white-space: nowrap;
+}
+
+.login-btn {
+    background-color: transparent;
+    border: 1px solid var(--color-secondary);
+    color: var(--color-secondary);
+}
+
+.signup-btn {
+    display: flex;
+    background-color: var(--color-secondary);
+    border: 1px solid #333;
+    color: white;
+}
+
+.menu-icon {
+    display: none; 
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.profile-icon-btn {
+    background: var(--color-primary);
+    border: none;
+    cursor: pointer;
+    color: var(--color-secondary); 
+    padding: 5px 8px; 
+    border-radius: 50%;
+    transition: background-color 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 10px 20px; 
+    }
+    
+    .nav-links {
+        display: none;
+    }
+
+    .auth-buttons {
+        display: none; 
+    }
+    
+    .navigation {
+        gap: 15px;
+    }
+    
+    .auth-buttons .btn {
+        padding: 6px 10px;
+        font-size: var(--text-body-small, 13px);
+        border-radius: 8px;
+    }
+    
+    .menu-icon {
+        display: block; 
+    }
+
+    .profile-icon-btn {
+        display: none; 
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar {
+      padding: 10px 10px;
+      height: 70px;
+    }
+
+    .auth-buttons {
+      display: none; 
+    }
+
+    .logo {
+      margin-top: 1vh;
+      font-size: 20px;
+    }
+
+    .profile-icon-btn {
+        display: none; 
+    }
+}

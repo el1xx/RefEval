@@ -1,0 +1,119 @@
+.process-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    padding: 40px 20px;
+    width: 100%;
+    min-height: 70vh;
+}
+
+.process-page-content {
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+}
+
+.page-title {
+    font-size: var(--text-h2);
+    font-weight: 700;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.progress-section {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 50px;
+}
+
+.progress-text {
+    font-size: var(--text-h5);
+    margin-bottom: 10px;
+    color: var(--color-text-secondary);
+}
+
+.progress-bar-container {
+    width: 100%;
+    height: 25px;
+    background-color: var(--bg-secondary);
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background-color: var(--color-secondary);
+    transition: width 0.5s ease;
+    border-radius: 4px;
+}
+
+.current-status {
+    font-size: var(--text-h5);
+    color: var(--color-text-secondary);
+}
+
+.stats-section {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 60px;
+    line-height: 1.8;
+}
+
+.stat-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--text-h5);
+    padding: 2px 0;
+}
+
+.stat-label {
+    font-weight: 400;
+    color: var(--color-text-secondary);
+    flex-basis: 70%; 
+}
+
+.stat-value {
+    font-weight: 600;
+    color: var(--color-text-secondary);
+    text-align: right;
+    flex-basis: 30%; 
+}
+
+.mistake-value {
+    color: var(--color-red); 
+}
+
+.action-buttons-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+.action-buttons-container .button-component {
+    width: 50%;
+    font-size: var(--text-body);
+    padding: 15px 20px;
+}
+
+@media (max-width: 480px) {
+    .action-buttons-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .action-buttons-container .button-component {
+        width: 100%;
+    }
+
+    .stat-label {
+        flex-basis: 60%; 
+    }
+    
+    .stat-value {
+        flex-basis: 40%;
+    }
+}
