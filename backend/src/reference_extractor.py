@@ -1,4 +1,6 @@
 import os
+import json
+import tempfile
 import logging
 import shutil
 from pathlib import Path
@@ -22,7 +24,21 @@ class ExtractorConfig:
     def __post_init__(self):
         os.makedirs(self.input_dir, exist_ok=True)
         os.makedirs(self.output_dir, exist_ok=True)
-        if not os.path.exists(self.grobid_config_path):
+
+        grobid_url = os.getenv("GROBID_URL", "").strip()
+        if grobid_url and os.path.exists(self.grobid_config_path):
+            with open(self.grobid_config_path) as f:
+                cfg = json.load(f)
+            if cfg.get("grobid_server") != grobid_url:
+                cfg["grobid_server"] = grobid_url
+                tmp = tempfile.NamedTemporaryFile(
+                    mode="w", suffix=".json", delete=False
+                )
+                json.dump(cfg, tmp)
+                tmp.close()
+                self.grobid_config_path = tmp.name
+                logger.info(f"Grobid URL overridden to {grobid_url}")
+        elif not os.path.exists(self.grobid_config_path):
             logger.warning(f"Grobid config not found: {self.grobid_config_path}")
 
 
