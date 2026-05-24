@@ -38,7 +38,15 @@ function Results() {
             <div className="results-item-meta">
               <span>{entry.result.total_references} references</span>
               <span>Avg score: {entry.result.average_score}/100</span>
-              <span>{new Date(entry.timestamp).toLocaleString()}</span>
+              <span>{new Date(entry.timestamp).toLocaleString('sk-SK', {
+                      day: '2-digit',
+                      month: '2-digit', 
+                      year: 'numeric',
+                      hour: '2-digit',
+                      minute: '2-digit',
+                      hour12: false
+                    })}
+              </span>
             </div>
           </li>
         ))}

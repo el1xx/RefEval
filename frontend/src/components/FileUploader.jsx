@@ -14,6 +14,7 @@ function FileUploader() {
   const [progress, setProgress] = useState(0)
   const [progressMessage, setProgressMessage] = useState('')
   const [error, setError] = useState(null)
+  const [showAllFiles, setShowAllFiles] = useState(false)
   const navigate = useNavigate()
 
   const handleFileChange = (event) => {
@@ -73,54 +74,48 @@ function FileUploader() {
         <div className="drop-zone">
           {!isLoading ? (
             <>
-              <button
-                className="select-files-btn"
-                onClick={() => fileInputRef.current.click()}
-              >
-                Select files
-              </button>
+              <div style={{ 
+                display: 'flex', 
+                flexDirection: 'column', 
+                alignItems: 'center',
+                flex: files.length > 0 ? '0 0 auto' : '1',
+                justifyContent: 'center'
+              }}>
+                <button className="select-files-btn" onClick={() => fileInputRef.current.click()}>
+                  Select files
+                </button>
+                <p className="drop-text">Or drop your files here</p>
+                <p className="supported-format">Supported format: .pdf</p>
+              </div>
 
-              <p className="drop-text">Or drop your files here</p>
-              <p className="supported-format">Supported format: .pdf</p>
-
-              <input
-                ref={fileInputRef}
-                type="file"
-                accept=".pdf"
-                multiple
-                hidden
-                onChange={handleFileChange}
-              />
+              <input ref={fileInputRef} type="file" accept=".pdf" multiple hidden onChange={handleFileChange} />
 
               {files.length > 0 && (
                 <ul className="file-list">
-                  {files.map((file, index) => (
+                  {(showAllFiles ? files : files.slice(0, 3)).map((file, index) => (
                     <li key={index} className="file-item">
                       <span className="file-name">{file.name}</span>
                     </li>
                   ))}
+                  {files.length > 3 && (
+                    <li className="file-item-more" onClick={() => setShowAllFiles(p => !p)}>
+                      {showAllFiles ? 'Show less' : `+${files.length - 3} more files...`}
+                    </li>
+                  )}
                 </ul>
               )}
 
               {files.length > 0 && (
                 <div className="validation-options">
                   <label className="validate-label">
-                    <input
-                      type="checkbox"
-                      checked={validate}
-                      onChange={(e) => setValidate(e.target.checked)}
-                    />
+                    <input type="checkbox" checked={validate}
+                      onChange={(e) => setValidate(e.target.checked)} />
                     Validate references online
                   </label>
-
                   {validate && (
-                    <input
-                      type="email"
-                      className="email-input"
+                    <input type="email" className="email-input"
                       placeholder="Your email (required for validation)"
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                    />
+                      value={email} onChange={(e) => setEmail(e.target.value)} />
                   )}
                 </div>
               )}

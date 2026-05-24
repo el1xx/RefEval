@@ -89,6 +89,12 @@
     justify-content: center;
 }
 
+.nav-link-disabled {
+  opacity: 0.4;
+  pointer-events: none;
+  cursor: default;
+}
+
 @media (max-width: 768px) {
     .navbar {
         padding: 10px 20px; 

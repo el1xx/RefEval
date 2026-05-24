@@ -32,7 +32,7 @@ class Config:
     input_dir: str = "./input"
     output_dir: str = "./output"
     n: int = 8
-    consolidate_citations: bool = True
+    consolidate_citations: bool = False
     validate: bool = True
     min_confidence: float = 0.65
     validation_timeout: int = 30

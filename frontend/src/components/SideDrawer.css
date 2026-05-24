@@ -61,3 +61,13 @@
 .drawer-nav-links a:hover {
     background-color: var(--color-primary);
 }
+
+.drawer-nav-links a.nav-link-disabled {
+  opacity: 0.4;
+  pointer-events: none;
+  cursor: default;
+}
+
+.drawer-nav-links a.nav-link-disabled:hover {
+  background-color: transparent;
+}

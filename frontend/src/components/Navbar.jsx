@@ -20,9 +20,9 @@ function Navbar() {
       <div className="navigation">
         <nav className="nav-links">
           <Link to="/">Home</Link>
-          <Link to="/features">Features</Link>
-          <Link to="/aboutus">About us</Link>
-          <Link to="/contact">Contact</Link>
+          <Link to="/features" className="nav-link-disabled" tabIndex={-1}>Features</Link>
+          <Link to="/aboutus" className="nav-link-disabled" tabIndex={-1}>About us</Link>
+          <Link to="/contact" className="nav-link-disabled" tabIndex={-1}>Contact</Link>
         </nav>
 
         <div className="menu-icon" onClick={toggleDrawer}>
